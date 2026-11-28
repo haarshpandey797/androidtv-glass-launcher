@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Everything you are likely to want to change lives in this file.
+  After editing, run build-and-install.bat (Windows) to rebuild and reinstall.
+-->
+<resources>
+    <!-- The apps in the dock, left to right (package names). Up to 5; with 5 the tiles get a bit smaller. -->
+    <string-array name="dock_packages">
+        <item>in.startv.hotstar</item>
+        <item>com.google.android.youtube.tv</item>
+        <item>com.netflix.mediaclient</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+        <item>com.sonyliv</item>
+    </string-array>
+
+    <!-- Name shown after the greeting ("Good evening, NAME"). Leave empty for no name. -->
+    <string name="greeting_name"></string>
+
+    <!-- Background colour. Pitch black by default. -->
+    <color name="background">#FF000000</color>
+
+    <!--
+      Landscape photos behind the home screen and in the screensaver. About once a week the TV
+      downloads a fresh random set of Wikimedia Commons featured nature photos (the photos Commons
+      voted the best) and rotates through them. Set landscapes_enabled to false for plain black.
+    -->
+    <bool name="landscapes_enabled">true</bool>
+    <integer name="landscape_seconds">40</integer>
+    <!-- Minutes without a key press on the home screen before only the photos and a clock stay
+         (a screensaver that never covers other apps or HDMI). 0 turns it off. -->
+    <integer name="idle_screensaver_minutes">3</integer>
+    <integer name="landscape_count">24</integer>
+    <integer name="landscape_refresh_days">7</integer>
+    <!-- Commons gallery pages to take photos from (all pages whose title starts with this). -->
+    <string name="landscape_galleries">Featured pictures/Places/Natural/</string>
+
+    <!--
+      Fixed wallpaper instead of photos: put a 1280x720 JPG at res/drawable-nodpi/wallpaper.jpg and rebuild.
+      It is darkened by this much (0 = not at all, 255 = fully black) so text stays readable.
+    -->
+    <integer name="wallpaper_dim">150</integer>
+
+    <!-- Apps that never appear in the grid (the Settings pill already opens Settings). -->
+    <string-array name="hidden_packages">
+        <item>com.android.tv.settings</item>
+        <item>com.google.android.tv.remote.service</item>
+        <item>com.vs.phoneremote.google</item>
+        <item>com.vstv.pisces.launcher</item>
+        <item>com.vstv.fallbackhome</item>
+    </string-array>
+
+    <!-- Input source ids used when the TV does not report them (3 = AV, 9 = HDMI 1, 10 = HDMI 2). -->
+    <string name="input_list_fallback">3,9,10</string>
+    <!-- Soft pink unicorn theme (used on the second TV). Default off. -->
+    <bool name="unicorn_theme">false</bool>
+    <!-- When unicorn_theme is on, these Commons searches (| separated) supply the live wallpaper. -->
+    <!-- Commons categories for the unicorn theme's live wallpaper (| separated). -->
+    <string name="theme_categories">Cherry blossoms|Pink flowers|Rainbows|Unicorns in art|Unicorn sculptures|Carousel unicorns</string>
+    <string name="theme_search">cute unicorn|rainbow unicorn|pink pastel sky|unicorn illustration|rainbow clouds sky</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home</string>
+    <string name="switcher_label">Home input switcher</string>
+    <string name="switcher_description">Lets the home screen\'s Inputs menu pick HDMI or AV in the TV\'s own input panel. It only reads that panel.</string>
+</resources>
